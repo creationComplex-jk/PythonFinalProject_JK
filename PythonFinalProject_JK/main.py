@@ -120,7 +120,7 @@ def application():
         elif choice == "0":
             Exit = True
 
-DEBUG = True
+DEBUG = False
 if DEBUG == True:
     shop.testing_demo()
 
