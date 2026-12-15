@@ -117,6 +117,8 @@ def application():
             print("")
             see_statistics()
             print("")
+        elif choice == "test" or choice == "Test":
+            shop.testing_demo()
         elif choice == "0":
             Exit = True
 

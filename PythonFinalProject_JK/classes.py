@@ -1,6 +1,3 @@
-from typing import Self
-
-
 class Customer:
     def __init__(self, last_name, customer_id, phone_number):
         self.last_name = last_name
@@ -114,15 +111,23 @@ class Shop:
         self.snowboards = 1000
 
     def testing_demo(self):
+        print("")
         self.add_customer("Kristoff", 5036792076)
         self.add_customer("1234567890", 0000000000)
-        self.add_customer("<>/-|\{}[]()=+", 9999999999)
+        self.add_customer("<>/-|}[]()=+", 9999999999)
         self.new_rental(2,500, 1000, 999)
         self.new_rental(1, 250, 0, 0)
         self.new_rental(3, 500, 1, 10)
         self.complete_rental(1)
         self.complete_rental(2)
         self.complete_rental(3)
-
+        print("")
+        for Customer in self.customer_list:
+            Customer.display()
+            print("")
+        for Rental in self.rental_list:
+            Rental.display()
+            print("")
+        print("")
 
 
